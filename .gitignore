@@ -1,0 +1,13 @@
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+.httr-oauth
+.quarto
+rsconnect/
+ohio_map_gap.rds
+
+ohio_crc_atlas_references_2026-08-16.txt
+.Rproj.user
